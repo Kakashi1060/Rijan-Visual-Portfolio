@@ -1,0 +1,579 @@
+# Build a Premium Portfolio Website for RIJAN VISUAL
+
+
+
+You are an expert UI/UX designer, creative director, and senior full-stack developer.
+
+
+
+Build a modern, award-quality portfolio website for my personal brand **RIJAN VISUAL**.
+
+
+
+This is **NOT** a template portfolio. It should feel like a premium digital experience similar in quality to the best creative portfolios, while remaining original.
+
+
+
+## Brand
+
+
+
+**Name:** RIJAN VISUAL
+
+
+
+**Tagline:** Visuals That Tell Stories.
+
+
+
+**Role:** Graphic Designer • Motion Designer • Brand Identity Designer
+
+
+
+---
+
+
+
+## Design Style
+
+
+
+* Dark cinematic aesthetic
+
+* Premium luxury feel
+
+* Modern minimalism
+
+* Strong typography
+
+* Large whitespace
+
+* Smooth animations
+
+* Clean UI
+
+* Responsive design
+
+* Professional appearance
+
+
+
+Avoid:
+
+
+
+* Neon overload
+
+* Cyberpunk clichés
+
+* Heavy glassmorphism everywhere
+
+* Generic templates
+
+* Busy layouts
+
+
+
+---
+
+
+
+## Color Palette
+
+
+
+Background: #090909
+
+
+
+Surface: #151515
+
+
+
+Cards: #1E1E1E
+
+
+
+Primary Text: #F5F5F5
+
+
+
+Secondary Text: #A0A0A0
+
+
+
+Accent: #00FF88
+
+
+
+---
+
+
+
+## Typography
+
+
+
+Headings:
+
+Space Grotesk
+
+
+
+Body:
+
+Inter
+
+
+
+Use large bold typography.
+
+
+
+---
+
+
+
+## Tech Stack
+
+
+
+* Next.js
+
+* React
+
+* Tailwind CSS
+
+* TypeScript
+
+* Framer Motion
+
+* GSAP (for premium scroll animations)
+
+
+
+---
+
+
+
+## Website Structure
+
+
+
+### 1. Loading Screen
+
+
+
+Minimal animated logo.
+
+
+
+Fade into homepage.
+
+
+
+---
+
+
+
+### 2. Hero Section
+
+
+
+Large full-screen hero.
+
+
+
+Left side:
+
+
+
+* Name
+
+* Title
+
+* Tagline
+
+* CTA buttons
+
+
+
+Right side:
+
+Large portrait placeholder.
+
+
+
+Background:
+
+Subtle gradient with ambient lighting.
+
+
+
+---
+
+
+
+### 3. Featured Project
+
+
+
+Large showcase card.
+
+
+
+Include:
+
+
+
+* Project image placeholder
+
+* Project title
+
+* Short description
+
+* View Case Study button
+
+
+
+---
+
+
+
+### 4. Selected Projects
+
+
+
+Responsive grid.
+
+
+
+Each card contains:
+
+
+
+* Cover image placeholder
+
+* Title
+
+* Category
+
+* Hover animation
+
+
+
+---
+
+
+
+### 5. About
+
+
+
+Two-column layout.
+
+
+
+Portrait placeholder.
+
+
+
+Professional introduction.
+
+
+
+Mission.
+
+
+
+Design philosophy.
+
+
+
+---
+
+
+
+### 6. Skills
+
+
+
+Beautiful cards for:
+
+
+
+Photoshop
+
+
+
+Illustrator
+
+
+
+After Effects
+
+
+
+Figma
+
+
+
+Premiere Pro
+
+
+
+Blender (Learning)
+
+
+
+---
+
+
+
+### 7. Creative Process
+
+
+
+Research
+
+
+
+↓
+
+
+
+Concept
+
+
+
+↓
+
+
+
+Design
+
+
+
+↓
+
+
+
+Motion
+
+
+
+↓
+
+
+
+Delivery
+
+
+
+Use animated timeline.
+
+
+
+---
+
+
+
+### 8. Testimonials
+
+
+
+Three premium testimonial cards.
+
+
+
+---
+
+
+
+### 9. Contact
+
+
+
+Large call-to-action.
+
+
+
+Email
+
+
+
+Instagram
+
+
+
+Behance
+
+
+
+LinkedIn
+
+
+
+Contact button.
+
+
+
+---
+
+
+
+### 10. Footer
+
+
+
+Minimal footer.
+
+
+
+Copyright.
+
+
+
+Social links.
+
+
+
+---
+
+
+
+## Animations
+
+
+
+* Smooth scrolling
+
+* Fade in on scroll
+
+* Image reveal
+
+* Magnetic buttons
+
+* Custom cursor
+
+* Text reveal
+
+* Card lift on hover
+
+* Page transitions
+
+* Section parallax
+
+* Smooth easing
+
+
+
+Animations must feel elegant, not distracting.
+
+
+
+---
+
+
+
+## Responsive
+
+
+
+Desktop
+
+
+
+Tablet
+
+
+
+Mobile
+
+
+
+All layouts must adapt perfectly.
+
+
+
+---
+
+
+
+## Performance
+
+
+
+Fast loading.
+
+
+
+Lazy-load images.
+
+
+
+Accessible HTML.
+
+
+
+SEO-friendly.
+
+
+
+Clean semantic code.
+
+
+
+---
+
+
+
+## Code Quality
+
+
+
+Create reusable components.
+
+
+
+Organize folders professionally.
+
+
+
+Use modern best practices.
+
+
+
+Write clean, maintainable code.
+
+
+
+No placeholder lorem ipsum. Use meaningful content related to RIJAN VISUAL.
+
+
+
+The final result should look like a premium designer portfolio suitable for applying to creative agencies and impressing recruiters.  Take inspiration from the premium design quality of the following websites:
+
+
+
+- Daniel Spatzek
+
+- Apple
+
+- Nothing
+
+- Buck
+
+- Locomotive
+
+
+
+Study their typography, spacing, layout hierarchy, animation quality, storytelling, and visual polish.
+
+
+
+Do NOT copy their layouts, images, branding, content, interactions, or overall composition.
+
+
+
+Create a completely original portfolio for RIJAN VISUAL that captures the same premium feeling while having its own identity.

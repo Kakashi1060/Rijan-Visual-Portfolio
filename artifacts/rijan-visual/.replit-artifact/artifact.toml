@@ -1,0 +1,27 @@
+kind = "web"
+previewPath = "/"
+title = "RIJAN VISUAL Portfolio"
+version = "1.0.0"
+id = "artifacts/rijan-visual"
+router = "path"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 25432
+
+[services.development]
+run = "pnpm --filter @workspace/rijan-visual run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/rijan-visual", "run", "build" ]
+serve = "static"
+publicDir = "artifacts/rijan-visual/dist/public"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "25432"
+BASE_PATH = "/"
